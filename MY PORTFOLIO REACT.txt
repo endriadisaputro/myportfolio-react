@@ -1,0 +1,25 @@
+1. Install vite
+npm create vite@latest
+
+2. buka code editor
+3. hapus folder assets
+4. hapus semua isi file index.css
+5. hapus file app.css
+6. install tailwind
+npm install tailwindcss @tailwindcss/vite
+
+7. buka file vite.config.ts
+-> import tailwind
+import tailwindcss from "@tailwindcss/vite";
+
+-> tambahkan tailwindcss() pada plugins
+
+8. buka file index.css
+-> import tailwind
+@import "tailwindcss";
+
+9. buka file App.tsx
+-> hapus isi konten didalam return
+-> hapus const
+-> hapus semua import
+-> 
